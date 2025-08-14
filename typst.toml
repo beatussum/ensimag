@@ -1,0 +1,16 @@
+[package]
+name = "ensimag"
+version = "0.1.0"
+compiler = "0.13.1"
+entrypoint = "lib.typ"
+authors = ["Mattéo Rossillol‑‑Laruelle <beatussum@protonmail.com>"]
+license = "GPL-3.0-or-later"
+description = "A Typst template for ENSIMAG internship"
+repository = "https://github.com/beatussum/ensimag"
+categories = ["report"]
+disciplines = ["computer-science", "engineering", "mathematics"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
